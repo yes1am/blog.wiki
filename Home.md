@@ -8,3 +8,6 @@
     - [关于 rel=noopener](https://github.com/yes1am/blog/wiki/%E5%85%B3%E4%BA%8E-rel=noopener)
     - [AngularJS 团队 Git 提交信息约定](https://github.com/yes1am/blog/wiki/AngularJS-%E5%9B%A2%E9%98%9F-Git-%E6%8F%90%E4%BA%A4%E4%BF%A1%E6%81%AF%E7%BA%A6%E5%AE%9A)
     - [JSON Schema](https://github.com/yes1am/blog/wiki/JSON-Schema)
+- Lifehack
+    - [20 个 Google 搜索 Tips 来高效使用 Google](https://github.com/yes1am/blog/wiki/20-%E4%B8%AA-Google-%E6%90%9C%E7%B4%A2-Tips-%E6%9D%A5%E9%AB%98%E6%95%88%E4%BD%BF%E7%94%A8-Google)
+    - [37 个高级 Google 搜索 Tips](https://github.com/yes1am/blog/wiki/37-%E4%B8%AA%E9%AB%98%E7%BA%A7-Google-%E6%90%9C%E7%B4%A2-Tips)
