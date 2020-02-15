@@ -1,6 +1,7 @@
 ## 我做的小玩意
 
 - [essay-outline](https://github.com/yes1am/essay-outline): 为文章生成大纲的 Chrome 插件
+- [单口喜剧表演手册](https://github.com/yes1am/stand-up-comedy)
 
 ## JavaScript
 
