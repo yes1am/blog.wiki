@@ -1,3 +1,7 @@
+## 我做的小玩意
+
+- [essay-outline](https://github.com/yes1am/essay-outline): 为文章生成大纲的 Chrome 插件
+
 ## JavaScript
 
 - [元素的宽高位置信息梳理](https://github.com/yes1am/blog/wiki/%E5%85%83%E7%B4%A0%E7%9A%84%E5%AE%BD%E9%AB%98%E4%BD%8D%E7%BD%AE%E4%BF%A1%E6%81%AF%E6%A2%B3%E7%90%86)
@@ -11,7 +15,6 @@
 - [JavaScript 数据类型与类型判断](https://github.com/yes1am/blog/wiki/JavaScript-%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%E4%B8%8E%E7%B1%BB%E5%9E%8B%E5%88%A4%E6%96%AD)
 - [for..of 和 for..in 的区别](https://github.com/yes1am/blog/wiki/for..of-%E5%92%8C-for..in-%E7%9A%84%E5%8C%BA%E5%88%AB)
 - [写给自己看的 next() 函数](https://github.com/yes1am/blog/wiki/%E5%86%99%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9C%8B%E7%9A%84-next()-%E5%87%BD%E6%95%B0)
-
 
 ## React
 
@@ -32,14 +35,7 @@
 - [两列布局，三列布局](https://github.com/yes1am/blog/wiki/%E4%B8%A4%E5%88%97%E5%B8%83%E5%B1%80%EF%BC%8C%E4%B8%89%E5%88%97%E5%B8%83%E5%B1%80)
 - [CSS 居中方案整理](https://github.com/yes1am/blog/wiki/CSS-%E5%B1%85%E4%B8%AD%E6%96%B9%E6%A1%88%E6%95%B4%E7%90%86)
 
-## 技术书籍
-
-- [图解 HTTP 协议](https://github.com/yes1am/blog/wiki/%E5%9B%BE%E8%A7%A3-HTTP-%E5%8D%8F%E8%AE%AE)
-- [编写可维护的 JavaScript](https://github.com/yes1am/blog/wiki/%E7%BC%96%E5%86%99%E5%8F%AF%E7%BB%B4%E6%8A%A4%E7%9A%84-JavaScript)
-- [鸟哥的 Linux 私房菜](https://github.com/yes1am/blog/wiki/%E9%B8%9F%E5%93%A5%E7%9A%84-Linux-%E7%A7%81%E6%88%BF%E8%8F%9C)
-- [JavaScript Promise迷你书](https://github.com/yes1am/blog/wiki/JavaScript-Promise%E8%BF%B7%E4%BD%A0%E4%B9%A6)
-
-## WEB 相关及工作梳理
+## WEB 相关知识，过往工作沉淀
 
 - [Web安全（DVWA）](https://github.com/yes1am/blog/wiki/Web%E5%AE%89%E5%85%A8%EF%BC%88DVWA%EF%BC%89)
 - [内存泄露与事件移除的必要性](https://github.com/yes1am/blog/wiki/%E5%86%85%E5%AD%98%E6%B3%84%E9%9C%B2%E4%B8%8E%E4%BA%8B%E4%BB%B6%E7%A7%BB%E9%99%A4%E7%9A%84%E5%BF%85%E8%A6%81%E6%80%A7)
@@ -49,6 +45,13 @@
 - [github travis ci 自动部署](https://github.com/yes1am/blog/wiki/github-travis-ci-%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2)
 - [浏览器缓存知识梳理](https://github.com/yes1am/blog/wiki/%E4%BA%86%E8%A7%A3%E6%B5%8F%E8%A7%88%E5%99%A8%E7%BC%93%E5%AD%98)
 - [WEB 系统登录相关知识梳理](https://github.com/yes1am/blog/wiki/WEB-%E7%B3%BB%E7%BB%9F%E7%99%BB%E5%BD%95%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86%E6%A2%B3%E7%90%86)
+
+## 技术书籍
+
+- [图解 HTTP 协议](https://github.com/yes1am/blog/wiki/%E5%9B%BE%E8%A7%A3-HTTP-%E5%8D%8F%E8%AE%AE)
+- [编写可维护的 JavaScript](https://github.com/yes1am/blog/wiki/%E7%BC%96%E5%86%99%E5%8F%AF%E7%BB%B4%E6%8A%A4%E7%9A%84-JavaScript)
+- [鸟哥的 Linux 私房菜](https://github.com/yes1am/blog/wiki/%E9%B8%9F%E5%93%A5%E7%9A%84-Linux-%E7%A7%81%E6%88%BF%E8%8F%9C)
+- [JavaScript Promise迷你书](https://github.com/yes1am/blog/wiki/JavaScript-Promise%E8%BF%B7%E4%BD%A0%E4%B9%A6)
 
 ## Linux
 
