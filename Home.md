@@ -56,7 +56,7 @@
 4. [前端调试指南](https://github.com/yes1am/blog/wiki/%E8%B0%83%E8%AF%95%E6%8C%87%E5%8D%97)
 5. [Markdown 转 email](https://github.com/yes1am/blog/wiki/Markdown-%E8%BD%AC-email)
 6. [github travis ci 自动部署](https://github.com/yes1am/blog/wiki/github-travis-ci-%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2)
-7. [浏览器缓存知识梳理](https://github.com/yes1am/blog/wiki/%E4%BA%86%E8%A7%A3%E6%B5%8F%E8%A7%88%E5%99%A8%E7%BC%93%E5%AD%98)
+7. [浏览器缓存知识梳理](https://github.com/yes1am/blog/wiki/%E6%B5%8F%E8%A7%88%E5%99%A8%E7%BC%93%E5%AD%98%E7%9F%A5%E8%AF%86%E6%A2%B3%E7%90%86)
 8. [WEB 系统登录相关知识梳理](https://github.com/yes1am/blog/wiki/WEB-%E7%B3%BB%E7%BB%9F%E7%99%BB%E5%BD%95%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86%E6%A2%B3%E7%90%86)
 
 ## 技术书籍
