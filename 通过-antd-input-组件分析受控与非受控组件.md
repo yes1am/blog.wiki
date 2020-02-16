@@ -53,6 +53,20 @@ renderInput(prefixCls: string) {
     
 3. 无论是否为受控组件，只要父组件传递了`onChange`事件，就会执行，**因此,可以通过onChange事件得到组件内部的状态**，但是因为非受控组件没有`props.value`,即onChange没有实际效果，因此受控组件需要`value`和`onChange`一起工作。  
 
+```js
+handleChange(value) {
+  if (!('value' in this.props)) {
+    this.setState({
+      currentValue: value,
+    });
+  }
+  // 只要存在该函数，就会执行
+  if (onChange) {
+    onChange(value);
+  }
+}
+```
+
 4. 非受控组件也可以接受`onChange`但不接受`value`，即最终渲染的值还是内部组件自己控制，但是可以通过`onChange`告诉父元素，现在内部的值是什么。  
 
 
