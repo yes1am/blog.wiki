@@ -23,19 +23,36 @@
 1. [不简单的 z-index](https://github.com/yes1am/blog/wiki/%E4%B8%8D%E7%AE%80%E5%8D%95%E7%9A%84-z-index)
 2. [两列布局，三列布局](https://github.com/yes1am/blog/wiki/%E4%B8%A4%E5%88%97%E5%B8%83%E5%B1%80%EF%BC%8C%E4%B8%89%E5%88%97%E5%B8%83%E5%B1%80)
 3. [CSS 居中方案整理](https://github.com/yes1am/blog/wiki/CSS-%E5%B1%85%E4%B8%AD%E6%96%B9%E6%A1%88%E6%95%B4%E7%90%86)
+4. [CSS 像素，设备像素，2倍图梳理](https://github.com/yes1am/blog/wiki/CSS-%E5%83%8F%E7%B4%A0%EF%BC%8C%E8%AE%BE%E5%A4%87%E5%83%8F%E7%B4%A0%EF%BC%8C2%E5%80%8D%E5%9B%BE%E6%A2%B3%E7%90%86)
 
 ## React
 
-1. [高阶组件](https://github.com/yes1am/blog/wiki/%E9%AB%98%E9%98%B6%E7%BB%84%E4%BB%B6)
-2. [Ant Design Menu 组件的使用与深入](https://github.com/yes1am/blog/wiki/Ant-Design-Menu-%E7%BB%84%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E4%B8%8E%E6%B7%B1%E5%85%A5)
-3. [React 事件处理](https://github.com/yes1am/blog/wiki/React-%E4%BA%8B%E4%BB%B6%E5%A4%84%E7%90%86)
-4. [讲讲吸顶效果与 react sticky](https://github.com/yes1am/blog/wiki/%E8%AE%B2%E8%AE%B2%E5%90%B8%E9%A1%B6%E6%95%88%E6%9E%9C%E4%B8%8E-react-sticky)
-5. [基于 express，搭建 react 的开发环境](https://github.com/yes1am/blog/wiki/%E5%9F%BA%E4%BA%8E-express%EF%BC%8C%E6%90%AD%E5%BB%BA-react-%E7%9A%84%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
-6. [通过 antd input 组件分析受控与非受控组件](https://github.com/yes1am/blog/wiki/%E9%80%9A%E8%BF%87-antd-input-%E7%BB%84%E4%BB%B6%E5%88%86%E6%9E%90%E5%8F%97%E6%8E%A7%E4%B8%8E%E9%9D%9E%E5%8F%97%E6%8E%A7%E7%BB%84%E4%BB%B6)
-7. [DebounceClick 组件](https://github.com/yes1am/blog/wiki/DebounceClick-%E7%BB%84%E4%BB%B6)
-8. [react component Align 组件分析](https://github.com/yes1am/blog/wiki/react-component-Align-%E7%BB%84%E4%BB%B6%E5%88%86%E6%9E%90)
-9. [React Portal 之事件冒泡](https://github.com/yes1am/blog/wiki/React-Portal-%E4%B9%8B%E4%BA%8B%E4%BB%B6%E5%86%92%E6%B3%A1)
-10. [React Transition Group 源码浅析](https://github.com/yes1am/blog/wiki/React-Transition-Group-%E6%BA%90%E7%A0%81%E6%B5%85%E6%9E%90)
+1. React 核心知识点整理
+   1. [高阶组件](https://github.com/yes1am/blog/wiki/%E9%AB%98%E9%98%B6%E7%BB%84%E4%BB%B6)
+   2. [React 事件处理](https://github.com/yes1am/blog/wiki/React-%E4%BA%8B%E4%BB%B6%E5%A4%84%E7%90%86)
+   3. [React Hooks](https://github.com/yes1am/blog/wiki/React-Hooks)
+   4. [React Context](https://github.com/yes1am/blog/wiki/React-Context)
+2. React 状态管理
+   1. [Redux 基础概念](https://github.com/yes1am/blog/wiki/Redux-%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
+   2. [Redux 中间件和异步操作](https://github.com/yes1am/blog/wiki/Redux-%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%92%8C%E5%BC%82%E6%AD%A5%E6%93%8D%E4%BD%9C)
+3. React 开发实践
+   1. [Ant Design Menu 组件的使用与深入](https://github.com/yes1am/blog/wiki/Ant-Design-Menu-%E7%BB%84%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E4%B8%8E%E6%B7%B1%E5%85%A5)
+   2. [讲讲吸顶效果与 react sticky](https://github.com/yes1am/blog/wiki/%E8%AE%B2%E8%AE%B2%E5%90%B8%E9%A1%B6%E6%95%88%E6%9E%9C%E4%B8%8E-react-sticky)
+   3. [基于 express，搭建 react 的开发环境](https://github.com/yes1am/blog/wiki/%E5%9F%BA%E4%BA%8E-express%EF%BC%8C%E6%90%AD%E5%BB%BA-react-%E7%9A%84%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
+   4. [通过 antd input 组件分析受控与非受控组件](https://github.com/yes1am/blog/wiki/%E9%80%9A%E8%BF%87-antd-input-%E7%BB%84%E4%BB%B6%E5%88%86%E6%9E%90%E5%8F%97%E6%8E%A7%E4%B8%8E%E9%9D%9E%E5%8F%97%E6%8E%A7%E7%BB%84%E4%BB%B6)
+   5. [DebounceClick 组件](https://github.com/yes1am/blog/wiki/DebounceClick-%E7%BB%84%E4%BB%B6)
+   6. [react component Align 组件分析](https://github.com/yes1am/blog/wiki/react-component-Align-%E7%BB%84%E4%BB%B6%E5%88%86%E6%9E%90)
+   7. [React Portal 之事件冒泡](https://github.com/yes1am/blog/wiki/React-Portal-%E4%B9%8B%E4%BA%8B%E4%BB%B6%E5%86%92%E6%B3%A1)
+   8. [React Transition Group 源码浅析](https://github.com/yes1am/blog/wiki/React-Transition-Group-%E6%BA%90%E7%A0%81%E6%B5%85%E6%9E%90)
+   9. [React.cloneElement 父组件向子组件注入 props](https://github.com/yes1am/blog/wiki/React.cloneElement-%E7%88%B6%E7%BB%84%E4%BB%B6%E5%90%91%E5%AD%90%E7%BB%84%E4%BB%B6%E6%B3%A8%E5%85%A5-props)
+   10. [一次 Align 组件的问题记录](https://github.com/yes1am/blog/wiki/%E4%B8%80%E6%AC%A1-Align-%E7%BB%84%E4%BB%B6%E7%9A%84%E9%97%AE%E9%A2%98%E8%AE%B0%E5%BD%95)
+
+
+## Vue.js
+
+1. [Vue.js 概览](https://github.com/yes1am/blog/wiki/Vue.js-%E6%A6%82%E8%A7%88)
+2. Vue.js 开发实践
+   1. [scoped 样式中的 deep](https://github.com/yes1am/blog/wiki/scoped-%E6%A0%B7%E5%BC%8F%E4%B8%AD%E7%9A%84-deep)
 
 ## Webpack
 
@@ -47,6 +64,12 @@
    5. [第五章：webpack构建速度和体积优化策略](https://github.com/yes1am/blog/wiki/%E7%AC%AC%E4%BA%94%E7%AB%A0%EF%BC%9Awebpack%E6%9E%84%E5%BB%BA%E9%80%9F%E5%BA%A6%E5%92%8C%E4%BD%93%E7%A7%AF%E4%BC%98%E5%8C%96%E7%AD%96%E7%95%A5)
    6. [第六章：通过源代码掌握webpack打包原理](https://github.com/yes1am/blog/wiki/%E7%AC%AC%E5%85%AD%E7%AB%A0%EF%BC%9A%E9%80%9A%E8%BF%87%E6%BA%90%E4%BB%A3%E7%A0%81%E6%8E%8C%E6%8F%A1webpack%E6%89%93%E5%8C%85%E5%8E%9F%E7%90%86)
    7. [第七章：编写Loader和插件](https://github.com/yes1am/blog/wiki/%E7%AC%AC%E4%B8%83%E7%AB%A0%EF%BC%9A%E7%BC%96%E5%86%99Loader%E5%92%8C%E6%8F%92%E4%BB%B6)
+
+## 测试
+
+1. [初识代码测试](https://github.com/yes1am/blog/wiki/%E4%BB%A3%E7%A0%81%E6%B5%8B%E8%AF%95---%E5%88%9D%E8%AF%86)
+2. [Jest 中 如何测试 setTimeout](https://github.com/yes1am/blog/wiki/Jest-%E4%B8%AD-%E5%A6%82%E4%BD%95%E6%B5%8B%E8%AF%95-setTimeout)
+3. [Jest Enzyme React 测试实践记录](https://github.com/yes1am/blog/wiki/Jest---Enzyme---React-%E6%B5%8B%E8%AF%95%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95)
 
 ## WEB 相关知识，过往工作沉淀
 
@@ -78,6 +101,7 @@
 ## Git
 
 1. [Git Commit Message 须知](https://github.com/yes1am/blog/wiki/Git-Commit-Message-%E9%A1%BB%E7%9F%A5)
+2. [.gitignore 模板](https://github.com/yes1am/blog/wiki/.gitignore-%E6%A8%A1%E6%9D%BF)
 
 ## 摄影
 
@@ -87,11 +111,12 @@
 ## 翻译
 
 1. [log4js](https://github.com/yes1am/blog/wiki/log4js)
-2. [介绍GitLab上的CI/CD](https://github.com/yes1am/blog/wiki/%E4%BB%8B%E7%BB%8DGitLab%E4%B8%8A%E7%9A%84CI-CD)
-3. [为GitLab Pages创建并调整GitLab CI/CD](https://github.com/yes1am/blog/wiki/%E4%B8%BAGitLab-Pages%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%B0%83%E6%95%B4GitLab-CI-CD)
-4. [关于 rel=noopener](https://github.com/yes1am/blog/wiki/%E5%85%B3%E4%BA%8E-rel=noopener)
-5. [AngularJS 团队 Git 提交信息约定](https://github.com/yes1am/blog/wiki/AngularJS-%E5%9B%A2%E9%98%9F-Git-%E6%8F%90%E4%BA%A4%E4%BF%A1%E6%81%AF%E7%BA%A6%E5%AE%9A)
-6. [JSON Schema](https://github.com/yes1am/blog/wiki/JSON-Schema)
+2. [log4js-node](https://github.com/yes1am/blog/wiki/log4js-node)
+3. [介绍GitLab上的CI/CD](https://github.com/yes1am/blog/wiki/%E4%BB%8B%E7%BB%8DGitLab%E4%B8%8A%E7%9A%84CI-CD)
+4. [为GitLab Pages创建并调整GitLab CI/CD](https://github.com/yes1am/blog/wiki/%E4%B8%BAGitLab-Pages%E5%88%9B%E5%BB%BA%E5%B9%B6%E8%B0%83%E6%95%B4GitLab-CI-CD)
+5. [关于 rel=noopener](https://github.com/yes1am/blog/wiki/%E5%85%B3%E4%BA%8E-rel=noopener)
+6. [AngularJS 团队 Git 提交信息约定](https://github.com/yes1am/blog/wiki/AngularJS-%E5%9B%A2%E9%98%9F-Git-%E6%8F%90%E4%BA%A4%E4%BF%A1%E6%81%AF%E7%BA%A6%E5%AE%9A)
+7. [JSON Schema](https://github.com/yes1am/blog/wiki/JSON-Schema)
 
 ## Lifehack
 
