@@ -54,6 +54,24 @@
 2. Vue.js 开发实践
    1. [scoped 样式中的 deep](https://github.com/yes1am/blog/wiki/scoped-%E6%A0%B7%E5%BC%8F%E4%B8%AD%E7%9A%84-deep)
 
+## TypeScript
+
+1. TS 语法及基础知识
+   1. [基础类型](https://github.com/yes1am/blog/wiki/%E5%9F%BA%E7%A1%80%E7%B1%BB%E5%9E%8B)
+   2. [变量声明](https://github.com/yes1am/blog/wiki/%E5%8F%98%E9%87%8F%E5%A3%B0%E6%98%8E)
+   3. [接口](https://github.com/yes1am/blog/wiki/%E6%8E%A5%E5%8F%A3)
+   4. [类](https://github.com/yes1am/blog/wiki/%E7%B1%BB)
+   5. [函数](https://github.com/yes1am/blog/wiki/%E5%87%BD%E6%95%B0)
+   6. [泛型](https://github.com/yes1am/blog/wiki/%E6%B3%9B%E5%9E%8B)
+   7. [枚举](https://github.com/yes1am/blog/wiki/%E6%9E%9A%E4%B8%BE)
+   8. [类型推论](https://github.com/yes1am/blog/wiki/%E7%B1%BB%E5%9E%8B%E6%8E%A8%E8%AE%BA)
+   9. [类型兼容性](https://github.com/yes1am/blog/wiki/%E7%B1%BB%E5%9E%8B%E5%85%BC%E5%AE%B9%E6%80%A7)
+   10. [高级类型](https://github.com/yes1am/blog/wiki/%E9%AB%98%E7%BA%A7%E7%B1%BB%E5%9E%8B)
+   11. [Symbol](https://github.com/yes1am/blog/wiki/Symbol)
+   12. [迭代器和生成器](https://github.com/yes1am/blog/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E5%92%8C%E7%94%9F%E6%88%90%E5%99%A8)
+   13. [模块](https://github.com/yes1am/blog/wiki/%E6%A8%A1%E5%9D%97)
+   14. [命名空间](https://github.com/yes1am/blog/wiki/%E5%91%BD%E5%90%8D%E7%A9%BA%E9%97%B4)
+   15. [JSX](https://github.com/yes1am/blog/wiki/JSX)
 ## Webpack
 
 1. 极客时间，玩转 Webpack 笔记, [程柳锋-玩转 webpack 源码仓库](https://github.com/cpselvis/geektime-webpack-course) 
